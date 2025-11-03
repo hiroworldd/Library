@@ -1,7 +1,4 @@
 <?php
-// index.php — Hiro's Library (single-file PHP website)
-// Make sure a 'covers' folder exists and contains cover images referenced in $bookInfo or a default.jpg
-
 // -----------------------------
 // Part I: Recursive Library Data
 // -----------------------------
@@ -454,3 +451,4 @@ window.onclick = e => { if (e.target==modal) modal.style.display='none'; }
 </script>
 </body>
 </html>
+
